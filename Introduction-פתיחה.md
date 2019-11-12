@@ -2,7 +2,7 @@
 
 <p dir=rtl>החברות הבאות, לדוגמא, עושות שימוש רב בפייתון:   </p>  
 
-![Industrial Light and Magic] (https://github.com/DSASC/PythonAtTamar/blob/master/WikiFigures/Selection_065.png)  
+![Industrial Light and Magic](https://github.com/DSASC/PythonAtTamar/blob/master/WikiFigures/Selection_065.png)  
 ![Social networks](https://github.com/DSASC/PythonAtTamar/blob/master/WikiFigures/Selection_066.png)  
 
 
